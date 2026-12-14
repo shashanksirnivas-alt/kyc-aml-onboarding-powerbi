@@ -1,2 +1,4 @@
-# kyc-aml-onboarding-powerbi
-An interactive KYC &amp; AML Onboarding Dashboard for analysing customer onboarding efficiency in Indian banking. Includes application funnel analysis, processing time KPIs, exception monitoring, channel performance, and synthetic sample datasets, with Power BI implementation resources.
+# Interactive dashboard
+Open `KYC_AML_Onboarding_Dashboard.html` in a modern browser. It is self-contained and includes interactive filters for channel, product, risk tier, customer type, and stage status.
+
+All records are synthetic and illustrative. This is a browser-based dashboard deliverable, not a native Power BI `.pbix` file.

@@ -1,0 +1,7 @@
+﻿StageKey,StageName,StageOrder
+1,Application Initiation and Consent,1
+2,Data Capture,2
+3,Identity Verification,3
+4,Screening and Risk Assessment,4
+5,Additional Due Diligence,5
+6,Account Activation and Post-Opening Quality,6
